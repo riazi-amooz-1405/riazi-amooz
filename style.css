@@ -1,0 +1,213 @@
+/* تنظیمات اصلی سایت */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    direction: rtl;
+    font-family: Tahoma, Arial, sans-serif;
+    background-color: #f4f8ff;
+    color: #263238;
+    line-height: 1.8;
+}
+
+/* سربرگ سایت */
+
+header {
+    background-color: #ffffff;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+}
+
+.logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #1769aa;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: #333;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #1687e8;
+}
+
+/* بخش معرفی سایت */
+
+.hero {
+    background: linear-gradient(135deg, #1769aa, #20b8c9);
+    color: white;
+    text-align: center;
+    padding: 90px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 19px;
+    margin-bottom: 30px;
+}
+
+/* دکمه شروع یادگیری */
+
+.btn {
+    display: inline-block;
+    background-color: #ffca28;
+    color: #263238;
+    padding: 12px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #ffffff;
+    transform: translateY(-3px);
+}
+
+/* بخش پایه های تحصیلی */
+
+.grades {
+    padding: 65px 7%;
+    text-align: center;
+}
+
+.grades h2 {
+    font-size: 28px;
+    margin-bottom: 35px;
+    color: #1769aa;
+}
+
+.grade-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+/* کارت های پایه ها */
+
+.grade-card {
+    background-color: white;
+    padding: 30px 15px;
+    border-radius: 18px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.grade-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.13);
+}
+
+.grade-card h3 {
+    font-size: 23px;
+    color: #1687e8;
+    margin-bottom: 10px;
+}
+
+.grade-card p {
+    color: #666;
+    margin-bottom: 18px;
+}
+
+.grade-card a {
+    display: inline-block;
+    background-color: #1687e8;
+    color: white;
+    padding: 8px 20px;
+    border-radius: 20px;
+    text-decoration: none;
+}
+
+.grade-card a:hover {
+    background-color: #0c4f85;
+}
+
+/* فیلم ها و درباره معلم */
+
+#videos,
+#about {
+    background-color: white;
+    margin: 30px 7%;
+    padding: 45px 20px;
+    border-radius: 18px;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+#videos h2,
+#about h2 {
+    color: #1769aa;
+    margin-bottom: 15px;
+    font-size: 26px;
+}
+
+/* پایین سایت */
+
+footer {
+    background-color: #123b5d;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+/* نمایش سایت در موبایل */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 27px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+    .grade-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 450px) {
+
+    .grade-container {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+}
